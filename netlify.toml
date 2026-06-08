@@ -1,0 +1,23 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[functions]
+  node_bundler = "esbuild"
+
+# La ruta amigable /api/send-email apunta a la función serverless
+[[redirects]]
+  from = "/api/send-email"
+  to = "/.netlify/functions/send-email"
+  status = 200
+  force = true
+
+# SPA fallback: cualquier otra ruta sirve el index (una sola página)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

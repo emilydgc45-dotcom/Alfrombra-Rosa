@@ -1,0 +1,4 @@
+# Permite que el formulario público llame a la función sin token de usuario.
+# (La función es un endpoint de contacto público; valida internamente con honeypot y límites.)
+[functions.send-email]
+verify_jwt = false

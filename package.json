@@ -1,0 +1,22 @@
+{
+  "name": "alfombra-rosa-onboarding",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Onboarding oficial Alfombra Rosa — AION Media Developers (React + Netlify Functions + Nodemailer)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "netlify": "netlify dev"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
